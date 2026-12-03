@@ -28,7 +28,7 @@ jobs:
           python -m PyInstaller
           --onefile
           --windowed
-          --add-data "deags:DEAG"
+          --add-data "deags:deags"
           --icon IMG_4249.ico
           --name ErtuGunnlaugur
           ertuGunnlaugur.py
@@ -39,7 +39,7 @@ jobs:
           python -m PyInstaller \
             --onedir \
             --windowed \
-            --add-data "deags:DEAG" \
+            --add-data "deags:deags" \
             --name ErtuGunnlaugur \
             ertuGunnlaugur.py
 
